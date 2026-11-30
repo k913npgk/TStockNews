@@ -1,4 +1,9 @@
 {
-  "date": "2026-11-29",
-  "status": "NON_TRADING_DAY"
+  "date": "2026-11-30",
+  "error": {
+    "date": "2026-11-30",
+    "message": "Official source failed: https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json (RemoteDisconnected)",
+    "type": "SourceError"
+  },
+  "status": "DAILY_FAILED"
 }
