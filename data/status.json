@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "eligible_count": 20,
-  "report": "reports/2026-12-09.md",
+  "date": "2026-12-10",
+  "eligible_count": 57,
+  "report": "reports/2026-12-10.md",
   "selected": 10,
   "status": "REPORT_READY",
   "strategy_version": "rules-v9-four-indicator-top10"
