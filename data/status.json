@@ -1,4 +1,8 @@
 {
-  "date": "2026-12-20",
-  "status": "NON_TRADING_DAY"
+  "date": "2026-12-21",
+  "eligible_count": 139,
+  "report": "reports/2026-12-21.md",
+  "selected": 10,
+  "status": "REPORT_READY",
+  "strategy_version": "rules-v9-four-indicator-top10"
 }
