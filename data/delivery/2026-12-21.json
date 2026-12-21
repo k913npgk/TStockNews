@@ -1,6 +1,7 @@
 {
   "payload_hash": "b6c43437b08a8b7cfcf7017a5acbbebfb02bae9bf767c71d68e5f0b656e6809b",
   "prepared_at": "2026-12-21T13:08:22.497927+00:00",
+  "recipient_count": 2,
   "retry_key": "ad39a8c3-d569-4974-9f40-14ecf48f6162",
-  "status": "PENDING"
+  "status": "SENT"
 }
